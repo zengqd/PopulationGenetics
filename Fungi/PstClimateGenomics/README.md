@@ -22,3 +22,11 @@ sample order; individual labels are not shown.
 
 The bundled CSV is synthetic. No study data or unpublished sample metadata
 are included.
+
+## Base R alternative
+
+`plot_membership.R` adapts the stacked-bar drawing step from `02 Population Structure.R` to the same CSV. It only draws precomputed fractions and needs no additional R packages.
+
+```bash
+Rscript plot_membership.R example/synthetic_membership.csv membership.pdf
+```
